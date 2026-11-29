@@ -51,7 +51,7 @@
 	<Toaster duration={8000} closeButton />
 	<ModeWatcher />
 	<ScrollToTop />
-	<main class="min-h-screen w-full">
+	<main class="min-h-screen w-full overflow-x-clip">
 		{@render children?.()}
 	</main>
 </Tooltip.Provider>
