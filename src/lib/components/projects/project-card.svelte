@@ -23,7 +23,7 @@
 	colors={mode.current === 'dark'
 		? ['#FF8A4C', '#fbbf24', '#38bdf8']
 		: ['#d8a34a', '#ead197', '#dbe4ea']}
-	class="transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+	class="min-w-1! transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
 >
 	<div class="flex h-full flex-col gap-4 p-6">
 		<div class="mb-2 text-xl">

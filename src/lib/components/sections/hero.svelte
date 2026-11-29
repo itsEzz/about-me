@@ -69,7 +69,7 @@
 				{m.hero_description()}
 			</h2>
 		</div>
-		<div class="flex justify-center gap-2">
+		<div class="flex flex-wrap justify-center gap-2">
 			<div transition:fly={{ delay: 300, duration: 1000, y: 200 }}>
 				<Button
 					href="https://github.com/itsEzz"
